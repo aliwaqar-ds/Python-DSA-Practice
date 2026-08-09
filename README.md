@@ -1,27 +1,26 @@
 # 🚀 Python Data Structures & Algorithms (DSA) Practice
 
-Welcome to my central repository for mastering Core Data Structures, Algorithms, and LeetCode problem-solving in Python! This project documents my journey building foundational data structures from scratch and solving real-world algorithmic challenges.
+Welcome to my central repository for mastering Core Data Structures, Algorithms, and LeetCode problem-solving in Python! This project tracks my step-by-step journey building foundational structures from scratch and understanding computational efficiency.
 
 ---
 
-## 📌 Repository Roadmap
+## 📌 Repository Roadmap & Progress
 
-| Module | Topic | Key Concepts | Status | Link |
+| Part | Module / Topic | Key Concepts Implemented | Status | Module Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **Linked Lists** | Singly & Doubly Linked Lists, Pointer Manipulation | ✅ Completed | [View Module](./01_Linked_Lists) |
+| **01** | **Linked Lists** | Singly & Doubly Linked Lists, Pointer Reversals, LeetCode Patterns | ✅ Completed | [View Module](./01_Linked_Lists) |
 | **02** | **Stacks & Queues** | LIFO & FIFO, Queue via 2 Stacks, Balanced Parentheses | ✅ Completed | [View Module](./02_Stacks_and_Queues) |
-| **03** | **Trees & BST** | Binary Search Trees, BFS & DFS Traversals (Pre/In/Post) | ⏳ In Progress | Coming Soon |
-| **04** | **Hash Tables** | Hash Functions, Collision Handling, Sets, Key Lookup | 📅 Upcoming | Coming Soon |
-| **05** | **Graphs** | Adjacency List/Matrix, Vertices & Edges, Graph Traversal | 📅 Upcoming | Coming Soon |
-| **06** | **Recursion** | Call Stack, Base/Recursive Cases, Recursive BSTs | 📅 Upcoming | Coming Soon |
-| **07** | **Sorting Algorithms** | Bubble, Selection, Insertion, Merge Sort, Quick Sort | 📅 Upcoming | Coming Soon |
+| **03** | **Trees & BST** | Binary Search Trees, BFS & DFS Traversals (Pre/In/Post) | ✅ Completed | [View Module](./03_Trees_and_BST) |
+| **04** | **Hash Tables & Graphs** | Separate Chaining, Dict/Set Applications, Adjacency Lists | ✅ Completed | [View Module](./04_Hash_Tables_and_Graphs) |
+| **05** | **Recursion & Sorting** | Merge Sort, Quick Sort, Recursive BSTs, $O(N \log N)$ Analysis | ✅ Completed | [View Module](./05_Recursion_and_Sorting) |
 
 ---
 
-## 🛠️ Tech Stack & Focus Areas
+## 🛠️ Tech Stack & Core Focus
 
 * **Language:** Python 3.x
-* **Core Concepts:** Object-Oriented Programming (OOP), Memory Pointer Tracking, Time & Space Complexity Analysis ($O(1)$, $O(N)$, $O(N \log N)$)
+* **Engineering Principles:** Object-Oriented Programming (OOP), Memory Pointer Management, Recursion, Divide & Conquer
+* **Complexity Analysis:** Time & Space Complexity ($O(1)$, $O(N)$, $O(N \log N)$, $O(N^2)$)
 * **Problem Solving:** LeetCode Exercises & Classic Algorithmic Patterns
 
 ---
